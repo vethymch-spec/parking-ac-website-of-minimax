@@ -108,3 +108,9 @@ temp/
 
 # Webdev artifacts (checkpoint zips, migrations, etc.)
 .webdev/
+
+# Manus specific files
+.manus/
+
+# Temporary files
+*.bak.bak
